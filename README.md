@@ -14,6 +14,7 @@ Data:Update(player, function(data) data.Coins += 10 end)
 **Docs: https://acidgorgon.github.io/Anchor/** ([getting started](https://acidgorgon.github.io/Anchor/guide/getting-started),
 [migrating from ProfileStore](https://acidgorgon.github.io/Anchor/guide/migrating),
 [API reference](https://acidgorgon.github.io/Anchor/reference/api)).
+Lessons from real game integrations (gotchas, decisions, open issues): [docs/LESSONS.md](docs/LESSONS.md).
 
 > [!NOTE]
 > **Made with Claude.** Most of Anchor was written with [Claude](https://claude.ai), Anthropic's AI, to speed up my own Roblox workflow. Issues and pull requests are welcome.
